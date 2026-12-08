@@ -1,0 +1,18 @@
+# Compiled simulation binaries & waveform dumps
+sim/
+*.vvp
+*.vcd
+*.fst
+*.lxt2
+obj_dir/
+
+# GTKWave saved session files (remove this line if you want to share your signal layout)
+*.gtkw
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
